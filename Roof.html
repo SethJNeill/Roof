@@ -1,0 +1,827 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2761
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\froman\fcharset0 Times-Roman;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
+\margl1440\margr1440\vieww29200\viewh18380\viewkind0
+\deftab720
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f0\fs24 \cf0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 \
+<!DOCTYPE html>\
+<html lang="en">\
+<head>\
+<meta charset="UTF-8"/>\
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>\
+<title>RoofBid Pro \'97 Instant AI Roofing Estimates</title>\
+<link rel="preconnect" href="https://fonts.googleapis.com"/>\
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>\
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>\
+<style>\
+:root \{\
+  --bg: #0f0f0e;\
+  --bg2: #181817;\
+  --bg3: #222220;\
+  --card: #1c1c1a;\
+  --border: rgba(255,255,255,0.08);\
+  --border2: rgba(255,255,255,0.14);\
+  --amber: #e8a020;\
+  --amber2: #f5b840;\
+  --green: #2ea86e;\
+  --green2: #38c47f;\
+  --text: #f0ede6;\
+  --text2: #9c9a92;\
+  --text3: #5c5a54;\
+  --danger: #e05050;\
+  --ff-display: 'Bebas Neue', sans-serif;\
+  --ff-body: 'DM Sans', sans-serif;\
+  --ff-mono: 'DM Mono', monospace;\
+\}\
+*, *::before, *::after \{ box-sizing: border-box; margin: 0; padding: 0; \}\
+html \{ scroll-behavior: smooth; \}\
+body \{ background: var(--bg); color: var(--text); font-family: var(--ff-body); font-size: 16px; line-height: 1.6; overflow-x: hidden; \}\
+ \
+/* NAV */\
+nav \{ position: sticky; top: 0; z-index: 100; background: rgba(15,15,14,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); padding: 0 2rem; display: flex; align-items: center; height: 60px; gap: 2rem; \}\
+.nav-logo \{ font-family: var(--ff-display); font-size: 22px; letter-spacing: .04em; color: var(--text); text-decoration: none; \}\
+.nav-logo span \{ color: var(--amber); \}\
+.nav-links \{ display: flex; gap: 1.5rem; margin-left: auto; \}\
+.nav-links a \{ font-size: 13px; font-weight: 500; color: var(--text2); text-decoration: none; transition: color .2s; \}\
+.nav-links a:hover \{ color: var(--text); \}\
+.nav-cta \{ background: var(--amber); color: #0f0f0e; border: none; padding: 8px 18px; border-radius: 6px; font-family: var(--ff-body); font-size: 13px; font-weight: 500; cursor: pointer; transition: background .2s; text-decoration: none; \}\
+.nav-cta:hover \{ background: var(--amber2); \}\
+ \
+/* HERO */\
+.hero \{ min-height: 88vh; display: flex; align-items: center; padding: 5rem 2rem 4rem; position: relative; overflow: hidden; \}\
+.hero-grid-bg \{ position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px); background-size: 48px 48px; pointer-events: none; \}\
+.hero-glow \{ position: absolute; top: -100px; right: -200px; width: 700px; height: 700px; background: radial-gradient(circle, rgba(232,160,32,.07) 0%, transparent 70%); pointer-events: none; \}\
+.hero-inner \{ max-width: 1100px; margin: 0 auto; width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; \}\
+.hero-eyebrow \{ font-family: var(--ff-mono); font-size: 12px; color: var(--amber); letter-spacing: .1em; text-transform: uppercase; margin-bottom: 1rem; \}\
+.hero-title \{ font-family: var(--ff-display); font-size: clamp(52px, 7vw, 86px); line-height: .95; letter-spacing: .01em; color: var(--text); margin-bottom: 1.5rem; \}\
+.hero-title em \{ color: var(--amber); font-style: normal; \}\
+.hero-subtitle \{ font-size: 17px; font-weight: 300; color: var(--text2); line-height: 1.7; max-width: 460px; margin-bottom: 2.5rem; \}\
+.hero-actions \{ display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; \}\
+.btn-primary \{ background: var(--amber); color: #0f0f0e; border: none; padding: 14px 28px; border-radius: 6px; font-family: var(--ff-body); font-size: 15px; font-weight: 500; cursor: pointer; transition: background .2s, transform .15s; text-decoration: none; display: inline-block; \}\
+.btn-primary:hover \{ background: var(--amber2); transform: translateY(-1px); \}\
+.btn-outline \{ background: transparent; color: var(--text); border: 1px solid var(--border2); padding: 13px 24px; border-radius: 6px; font-family: var(--ff-body); font-size: 15px; font-weight: 400; cursor: pointer; transition: border-color .2s, color .2s; text-decoration: none; display: inline-block; \}\
+.btn-outline:hover \{ border-color: rgba(255,255,255,.35); color: var(--text); \}\
+.hero-stat-row \{ display: flex; gap: 2rem; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border); \}\
+.hero-stat \{ display: flex; flex-direction: column; gap: 2px; \}\
+.hero-stat-num \{ font-family: var(--ff-display); font-size: 32px; color: var(--amber); \}\
+.hero-stat-label \{ font-size: 12px; color: var(--text3); font-family: var(--ff-mono); text-transform: uppercase; letter-spacing: .06em; \}\
+.hero-visual \{ background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; \}\
+.hv-titlebar \{ background: var(--bg2); padding: 12px 16px; display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--border); \}\
+.hv-dot \{ width: 10px; height: 10px; border-radius: 50%; \}\
+.hv-title \{ font-family: var(--ff-mono); font-size: 12px; color: var(--text3); margin-left: 6px; \}\
+.hv-body \{ padding: 1.5rem; \}\
+.hv-addr-row \{ display: flex; gap: 8px; margin-bottom: 1.25rem; \}\
+.hv-input \{ flex: 1; background: var(--bg3); border: 1px solid var(--border2); border-radius: 6px; padding: 10px 14px; font-family: var(--ff-mono); font-size: 12px; color: var(--text2); \}\
+.hv-btn \{ background: var(--green); color: #fff; border: none; border-radius: 6px; padding: 10px 14px; font-size: 12px; font-family: var(--ff-body); font-weight: 500; white-space: nowrap; cursor: pointer; \}\
+.hv-meas \{ background: var(--bg3); border-radius: 8px; padding: 1rem; margin-bottom: 1.25rem; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: .75rem; \}\
+.hv-m-item \{ display: flex; flex-direction: column; gap: 3px; \}\
+.hv-m-val \{ font-family: var(--ff-display); font-size: 22px; color: var(--green2); \}\
+.hv-m-lbl \{ font-size: 10px; color: var(--text3); font-family: var(--ff-mono); text-transform: uppercase; letter-spacing: .06em; \}\
+.hv-src \{ display: flex; gap: 6px; align-items: center; margin-top: 6px; \}\
+.hv-badge \{ font-size: 10px; padding: 2px 8px; border-radius: 20px; background: rgba(46,168,110,.15); color: var(--green2); border: 1px solid rgba(46,168,110,.25); font-family: var(--ff-mono); \}\
+.hv-lines \{ display: flex; flex-direction: column; gap: 6px; margin-bottom: 1rem; \}\
+.hv-line \{ display: flex; justify-content: space-between; font-size: 13px; padding: 6px 0; border-bottom: 1px solid var(--border); \}\
+.hv-line-label \{ color: var(--text2); \}\
+.hv-line-amt \{ font-family: var(--ff-mono); color: var(--text); \}\
+.hv-total-row \{ display: flex; justify-content: space-between; padding-top: 10px; \}\
+.hv-total-label \{ font-size: 15px; font-weight: 500; \}\
+.hv-total-amt \{ font-family: var(--ff-display); font-size: 28px; color: var(--amber); \}\
+ \
+/* FEATURES */\
+.section \{ padding: 6rem 2rem; \}\
+.section-inner \{ max-width: 1100px; margin: 0 auto; \}\
+.section-tag \{ font-family: var(--ff-mono); font-size: 11px; color: var(--amber); letter-spacing: .1em; text-transform: uppercase; margin-bottom: .75rem; \}\
+.section-title \{ font-family: var(--ff-display); font-size: clamp(36px, 5vw, 58px); line-height: 1; letter-spacing: .01em; margin-bottom: 1.5rem; \}\
+.section-sub \{ font-size: 16px; color: var(--text2); max-width: 560px; line-height: 1.7; margin-bottom: 3rem; \}\
+.features-grid \{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; \}\
+.feat-card \{ background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.75rem; transition: border-color .2s; \}\
+.feat-card:hover \{ border-color: var(--border2); \}\
+.feat-icon \{ width: 40px; height: 40px; background: rgba(232,160,32,.1); border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem; font-size: 18px; \}\
+.feat-title \{ font-size: 16px; font-weight: 500; margin-bottom: .5rem; \}\
+.feat-desc \{ font-size: 14px; color: var(--text2); line-height: 1.65; \}\
+ \
+/* HOW IT WORKS */\
+.how-section \{ background: var(--bg2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); \}\
+.steps-grid \{ display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; \}\
+.step \{ display: flex; flex-direction: column; gap: .75rem; \}\
+.step-num \{ font-family: var(--ff-display); font-size: 52px; color: var(--border2); line-height: 1; \}\
+.step-title \{ font-size: 15px; font-weight: 500; \}\
+.step-desc \{ font-size: 13px; color: var(--text2); line-height: 1.6; \}\
+.step-connector \{ display: none; \}\
+ \
+/* TOOL SECTION */\
+.tool-section \{ background: var(--bg); border-top: 1px solid var(--border); \}\
+.tool-wrapper \{ background: var(--card); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; \}\
+.tool-topbar \{ background: var(--bg2); padding: 14px 20px; display: flex; align-items: center; gap: 10px; border-bottom: 1px solid var(--border); \}\
+.tool-logo-icon \{ width: 30px; height: 30px; background: var(--green); border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 14px; flex-shrink: 0; \}\
+.tool-name \{ font-size: 14px; font-weight: 500; color: var(--text); \}\
+.tool-sub \{ font-size: 12px; color: var(--text3); \}\
+.tool-tab-row \{ display: flex; border-bottom: 1px solid var(--border); \}\
+.tool-tab \{ flex: 1; padding: .65rem; font-size: 13px; font-weight: 500; text-align: center; cursor: pointer; color: var(--text3); border-bottom: 2px solid transparent; transition: color .2s; font-family: var(--ff-body); background: none; border-left: none; border-right: none; border-top: none; \}\
+.tool-tab.active \{ color: var(--green2); border-bottom: 2px solid var(--green); \}\
+.tool-tab:hover \{ color: var(--text2); \}\
+.tool-panel \{ display: none; padding: 1.25rem 1.5rem; \}\
+.tool-panel.active \{ display: block; \}\
+.tlabel \{ font-size: 10px; font-weight: 500; color: var(--text3); text-transform: uppercase; letter-spacing: .07em; margin-bottom: 8px; font-family: var(--ff-mono); \}\
+.trow2 \{ display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; \}\
+.trow3 \{ display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-bottom: 12px; \}\
+.tfield \{ display: flex; flex-direction: column; gap: 4px; \}\
+.tfield label \{ font-size: 12px; color: var(--text2); \}\
+.tfield input, .tfield select \{ font-size: 13px; height: 36px; padding: 0 10px; background: var(--bg3); border: 1px solid var(--border2); border-radius: 6px; color: var(--text); font-family: var(--ff-body); outline: none; width: 100%; transition: border-color .2s; \}\
+.tfield input:focus, .tfield select:focus \{ border-color: var(--green); \}\
+.tfield select option \{ background: var(--bg2); \}\
+.taddr-row \{ display: flex; gap: 8px; margin-bottom: 12px; \}\
+.taddr-row input \{ flex: 1; font-size: 13px; height: 36px; padding: 0 12px; background: var(--bg3); border: 1px solid var(--border2); border-radius: 6px; color: var(--text); font-family: var(--ff-body); outline: none; transition: border-color .2s; \}\
+.taddr-row input:focus \{ border-color: var(--green); \}\
+.tmeas-btn \{ height: 36px; padding: 0 16px; font-size: 13px; background: var(--green); color: #fff; border: none; border-radius: 6px; cursor: pointer; font-family: var(--ff-body); font-weight: 500; white-space: nowrap; transition: background .2s; \}\
+.tmeas-btn:hover \{ background: var(--green2); \}\
+.tmeas-btn:disabled \{ background: var(--bg3); color: var(--text3); cursor: default; border: 1px solid var(--border); \}\
+.tmeas-card \{ background: var(--bg3); border: 1px solid var(--border); border-radius: 8px; padding: .85rem 1rem; margin-bottom: 14px; \}\
+.tmeas-row \{ display: flex; gap: 16px; flex-wrap: wrap; \}\
+.tmeas-item .mv \{ font-family: var(--ff-display); font-size: 20px; color: var(--green2); \}\
+.tmeas-item .ml \{ font-size: 10px; color: var(--text3); font-family: var(--ff-mono); text-transform: uppercase; letter-spacing: .05em; \}\
+.tsrc-badge \{ font-size: 10px; padding: 2px 8px; border-radius: 20px; background: rgba(46,168,110,.12); color: var(--green2); border: 1px solid rgba(46,168,110,.2); font-family: var(--ff-mono); margin-top: 8px; display: inline-block; \}\
+.tdivider \{ border: none; border-top: 1px solid var(--border); margin: 14px 0; \}\
+.taddon-row \{ display: flex; align-items: center; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--border); \}\
+.taddon-row:last-child \{ border: none; \}\
+.taddon-label \{ font-size: 13px; color: var(--text); \}\
+.taddon-sub \{ font-size: 11px; color: var(--text3); \}\
+.tinput-sm \{ width: 72px; font-size: 12px; height: 28px; padding: 0 8px; background: var(--bg3); border: 1px solid var(--border2); border-radius: 4px; color: var(--text); font-family: var(--ff-mono); text-align: right; outline: none; \}\
+.tinput-sm:focus \{ border-color: var(--green); \}\
+.ttoggle \{ position: relative; width: 36px; height: 20px; flex-shrink: 0; \}\
+.ttoggle input \{ opacity: 0; width: 0; height: 0; position: absolute; \}\
+.ttoggle-slider \{ position: absolute; inset: 0; background: var(--bg3); border: 1px solid var(--border2); border-radius: 20px; cursor: pointer; transition: background .2s; \}\
+.ttoggle input:checked ~ .ttoggle-slider \{ background: var(--green); border-color: var(--green); \}\
+.ttoggle-slider:before \{ content: ''; position: absolute; width: 14px; height: 14px; left: 2px; top: 2px; background: var(--text3); border-radius: 50%; transition: transform .2s, background .2s; \}\
+.ttoggle input:checked ~ .ttoggle-slider:before \{ transform: translateX(16px); background: #fff; \}\
+.tgen-btn \{ width: 100%; padding: .75rem; font-size: 14px; font-weight: 500; background: var(--amber); color: #0f0f0e; border: none; border-radius: 6px; cursor: pointer; margin-top: 6px; font-family: var(--ff-body); transition: background .2s, transform .15s; \}\
+.tgen-btn:hover \{ background: var(--amber2); transform: translateY(-1px); \}\
+.shingle-grid \{ display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; \}\
+.shingle-card \{ border: 1px solid var(--border); border-radius: 8px; padding: .65rem .9rem; cursor: pointer; transition: border-color .2s; background: var(--bg3); \}\
+.shingle-card:hover \{ border-color: var(--border2); \}\
+.shingle-card.selected \{ border: 2px solid var(--green); background: rgba(46,168,110,.06); \}\
+.shingle-name \{ font-size: 13px; font-weight: 500; color: var(--text); \}\
+.shingle-price \{ font-size: 12px; color: var(--text2); margin-top: 2px; \}\
+.shingle-warranty \{ font-size: 11px; color: var(--text3); margin-top: 2px; \}\
+.custom-shingle-box \{ border: 1px dashed var(--border2); border-radius: 8px; padding: .75rem; margin-bottom: 14px; \}\
+.custom-shingle-title \{ font-size: 11px; color: var(--text3); margin-bottom: 8px; font-family: var(--ff-mono); \}\
+.key-note \{ font-size: 12px; color: var(--text2); background: var(--bg3); border-radius: 6px; padding: .6rem .85rem; margin-bottom: 14px; line-height: 1.6; border: 1px solid var(--border); \}\
+.key-note a \{ color: var(--amber); \}\
+.bid-out-card \{ background: var(--bg2); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem 1.5rem; margin-top: 16px; \}\
+.bid-out-header \{ display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 14px; padding-bottom: 12px; border-bottom: 1px solid var(--border); \}\
+.bid-company \{ font-size: 15px; font-weight: 500; color: var(--text); \}\
+.bid-address \{ font-size: 12px; color: var(--text3); margin-top: 2px; \}\
+.bid-line \{ display: flex; justify-content: space-between; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--border); \}\
+.bid-line:last-child \{ border: none; \}\
+.bid-line-label \{ font-size: 13px; color: var(--text); \}\
+.bid-line-sub \{ font-size: 11px; color: var(--text3); \}\
+.bid-line-amt \{ font-size: 13px; font-family: var(--ff-mono); color: var(--text); \}\
+.bid-total-row \{ display: flex; justify-content: space-between; align-items: baseline; padding-top: 12px; margin-top: 8px; border-top: 1px solid var(--border2); \}\
+.bid-total-label \{ font-size: 15px; font-weight: 500; \}\
+.bid-total-amt \{ font-family: var(--ff-display); font-size: 32px; color: var(--amber); \}\
+.savings-strip \{ background: rgba(46,168,110,.1); border: 1px solid rgba(46,168,110,.2); border-radius: 6px; padding: .5rem .75rem; margin-top: 12px; font-size: 12px; color: var(--green2); \}\
+.bid-note-text \{ font-size: 12px; color: var(--text3); margin-top: 10px; line-height: 1.6; \}\
+.type-badge \{ font-size: 10px; padding: 2px 10px; border-radius: 20px; font-family: var(--ff-mono); \}\
+.type-rejuv \{ background: rgba(46,168,110,.12); color: var(--green2); border: 1px solid rgba(46,168,110,.2); \}\
+.type-replace \{ background: rgba(232,160,32,.1); color: var(--amber); border: 1px solid rgba(232,160,32,.2); \}\
+.settings-grid \{ display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; \}\
+ \
+/* PRICING */\
+.pricing-section \{ background: var(--bg2); border-top: 1px solid var(--border); \}\
+.pricing-grid \{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; \}\
+.pricing-card \{ background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; transition: border-color .2s; \}\
+.pricing-card.featured \{ border-color: var(--amber); background: rgba(232,160,32,.04); \}\
+.pricing-card:hover \{ border-color: var(--border2); \}\
+.pricing-card.featured:hover \{ border-color: var(--amber2); \}\
+.pricing-badge \{ font-size: 10px; padding: 3px 10px; border-radius: 20px; background: rgba(232,160,32,.15); color: var(--amber); border: 1px solid rgba(232,160,32,.25); font-family: var(--ff-mono); margin-bottom: 1rem; display: inline-block; \}\
+.pricing-name \{ font-size: 14px; font-weight: 500; color: var(--text2); margin-bottom: .5rem; \}\
+.pricing-price \{ font-family: var(--ff-display); font-size: 48px; color: var(--text); line-height: 1; margin-bottom: .25rem; \}\
+.pricing-price span \{ font-family: var(--ff-body); font-size: 14px; color: var(--text3); \}\
+.pricing-desc \{ font-size: 13px; color: var(--text3); margin-bottom: 1.5rem; line-height: 1.5; \}\
+.pricing-features \{ list-style: none; display: flex; flex-direction: column; gap: .6rem; margin-bottom: 2rem; \}\
+.pricing-features li \{ font-size: 13px; color: var(--text2); display: flex; align-items: center; gap: 8px; \}\
+.pricing-features li::before \{ content: '\uc0\u10003 '; color: var(--green2); font-weight: 500; flex-shrink: 0; \}\
+.pricing-btn \{ width: 100%; padding: 12px; font-size: 14px; font-weight: 500; border-radius: 6px; cursor: pointer; font-family: var(--ff-body); transition: background .2s; border: 1px solid var(--border2); background: transparent; color: var(--text); \}\
+.pricing-btn:hover \{ background: var(--bg3); \}\
+.pricing-card.featured .pricing-btn \{ background: var(--amber); color: #0f0f0e; border-color: var(--amber); \}\
+.pricing-card.featured .pricing-btn:hover \{ background: var(--amber2); \}\
+ \
+/* FOOTER */\
+footer \{ background: var(--bg); border-top: 1px solid var(--border); padding: 3rem 2rem; \}\
+.footer-inner \{ max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 2rem; flex-wrap: wrap; \}\
+.footer-logo \{ font-family: var(--ff-display); font-size: 20px; color: var(--text2); \}\
+.footer-logo span \{ color: var(--amber); \}\
+.footer-copy \{ font-size: 12px; color: var(--text3); \}\
+.footer-links \{ display: flex; gap: 1.5rem; \}\
+.footer-links a \{ font-size: 12px; color: var(--text3); text-decoration: none; \}\
+.footer-links a:hover \{ color: var(--text2); \}\
+ \
+/* SCROLL ANIMATIONS */\
+.fade-up \{ opacity: 0; transform: translateY(24px); transition: opacity .6s ease, transform .6s ease; \}\
+.fade-up.visible \{ opacity: 1; transform: translateY(0); \}\
+ \
+@media (max-width: 768px) \{\
+  .hero-inner \{ grid-template-columns: 1fr; gap: 2rem; \}\
+  .hero-visual \{ display: none; \}\
+  .features-grid \{ grid-template-columns: 1fr; \}\
+  .steps-grid \{ grid-template-columns: 1fr 1fr; \}\
+  .pricing-grid \{ grid-template-columns: 1fr; \}\
+  .trow2, .trow3 \{ grid-template-columns: 1fr; \}\
+  .shingle-grid \{ grid-template-columns: 1fr; \}\
+  nav .nav-links \{ display: none; \}\
+\}\
+</style>\
+</head>\
+<body>\
+ \
+<nav>\
+  <a class="nav-logo" href="#"><span>Roof</span>Bid Pro</a>\
+  <div class="nav-links">\
+    <a href="#features">Features</a>\
+    <a href="#tool">Try It</a>\
+    <a href="#pricing">Pricing</a>\
+  </div>\
+  <a class="nav-cta" href="#tool">Try It Free</a>\
+</nav>\
+ \
+<!-- HERO -->\
+<section class="hero">\
+  <div class="hero-grid-bg"></div>\
+  <div class="hero-glow"></div>\
+  <div class="hero-inner">\
+    <div>\
+      <p class="hero-eyebrow">Built for roofing contractors</p>\
+      <h1 class="hero-title">Stop losing<br/>bids to <em>speed</em></h1>\
+      <p class="hero-subtitle">RoofBid Pro pulls satellite roof measurements from any address and generates a professional estimate in under 60 seconds \'97 no ladder, no spreadsheet, no waiting.</p>\
+      <div class="hero-actions">\
+        <a class="btn-primary" href="#tool">Generate a free bid now</a>\
+        <a class="btn-outline" href="#features">See how it works</a>\
+      </div>\
+      <div class="hero-stat-row">\
+        <div class="hero-stat"><span class="hero-stat-num">60s</span><span class="hero-stat-label">Average bid time</span></div>\
+        <div class="hero-stat"><span class="hero-stat-num">31%</span><span class="hero-stat-label">Of jobs lost to slow quotes</span></div>\
+        <div class="hero-stat"><span class="hero-stat-num">2</span><span class="hero-stat-label">Measurement sources</span></div>\
+      </div>\
+    </div>\
+    <div class="hero-visual">\
+      <div class="hv-titlebar">\
+        <div class="hv-dot" style="background:#e05050"></div>\
+        <div class="hv-dot" style="background:#e8a020"></div>\
+        <div class="hv-dot" style="background:#2ea86e"></div>\
+        <span class="hv-title">roofbidpro.app</span>\
+      </div>\
+      <div class="hv-body">\
+        <div class="hv-addr-row">\
+          <div class="hv-input">1432 W Garland Ave, Spokane WA</div>\
+          <button class="hv-btn">\uc0\u8857  Measure</button>\
+        </div>\
+        <div class="hv-meas">\
+          <div class="hv-m-item"><span class="hv-m-val">2,184</span><span class="hv-m-lbl">Sq ft</span></div>\
+          <div class="hv-m-item"><span class="hv-m-val">6:12</span><span class="hv-m-lbl">Pitch</span></div>\
+          <div class="hv-m-item"><span class="hv-m-val">HIGH</span><span class="hv-m-lbl">Quality</span></div>\
+        </div>\
+        <div class="hv-src">\
+          <span class="hv-badge">Google Solar API \uc0\u10003 </span>\
+          <span class="hv-badge">OSM geocoded \uc0\u10003 </span>\
+        </div>\
+        <div style="margin-top:1rem"></div>\
+        <div class="hv-lines">\
+          <div class="hv-line"><span class="hv-line-label">Roof Maxx treatment</span><span class="hv-line-amt">$3,498</span></div>\
+          <div class="hv-line"><span class="hv-line-label">Roof tune-up package</span><span class="hv-line-amt">$250</span></div>\
+          <div class="hv-line"><span class="hv-line-label">Moss removal</span><span class="hv-line-amt">$655</span></div>\
+          <div class="hv-line"><span class="hv-line-label">WA tax (8.9%)</span><span class="hv-line-amt">$392</span></div>\
+        </div>\
+        <div class="hv-total-row">\
+          <span style="font-size:14px;color:#9c9a92">Total estimate</span>\
+          <span class="hv-total-amt">$4,795</span>\
+        </div>\
+      </div>\
+    </div>\
+  </div>\
+</section>\
+ \
+<!-- FEATURES -->\
+<section class="section" id="features">\
+  <div class="section-inner">\
+    <p class="section-tag fade-up">Why contractors switch</p>\
+    <h2 class="section-title fade-up">Everything your<br/>current process isn't</h2>\
+    <p class="section-sub fade-up">Most roofers still build quotes in Word docs and email them the next day. That gap costs jobs. RoofBid Pro closes it.</p>\
+    <div class="features-grid">\
+      <div class="feat-card fade-up">\
+        <div class="feat-icon">\uc0\u55357 \u57072 \u65039 </div>\
+        <h3 class="feat-title">Satellite roof measurement</h3>\
+        <p class="feat-desc">Enter any US address and pull real roof square footage, pitch, and segment count from Google's aerial imagery \'97 no climbing, no measuring tape.</p>\
+      </div>\
+      <div class="feat-card fade-up">\
+        <div class="feat-icon">\uc0\u9889 </div>\
+        <h3 class="feat-title">Bids in under 60 seconds</h3>\
+        <p class="feat-desc">From address to fully itemized estimate with tax, pitch multipliers, and add-ons calculated automatically. Send it while you're still in the driveway.</p>\
+      </div>\
+      <div class="feat-card fade-up">\
+        <div class="feat-icon">\uc0\u55356 \u57243 \u65039 </div>\
+        <h3 class="feat-title">Your prices, your margins</h3>\
+        <p class="feat-desc">Set your own pricing per square foot, waste factor, tax rate, and add-on costs. Every number is yours to control \'97 no locked-in pricing.</p>\
+      </div>\
+      <div class="feat-card fade-up">\
+        <div class="feat-icon">\uc0\u55356 \u57312 </div>\
+        <h3 class="feat-title">Rejuvenation + replacement</h3>\
+        <p class="feat-desc">Two complete estimating modules. Roof Maxx-style rejuvenation with tune-up and moss removal, or full replacement with 6 shingle types and custom materials.</p>\
+      </div>\
+      <div class="feat-card fade-up">\
+        <div class="feat-icon">\uc0\u55357 \u56516 </div>\
+        <h3 class="feat-title">Professional bid output</h3>\
+        <p class="feat-desc">Clean, branded estimates with your company name, line-item breakdown, tax, and a savings comparison vs. replacement that helps close the job on the spot.</p>\
+      </div>\
+      <div class="feat-card fade-up">\
+        <div class="feat-icon">\uc0\u55357 \u56561 </div>\
+        <h3 class="feat-title">Works from any device</h3>\
+        <p class="feat-desc">Runs in any browser \'97 laptop, tablet, or phone. No app to install, no account required to try. Set it up in 10 minutes and bid your first job today.</p>\
+      </div>\
+    </div>\
+  </div>\
+</section>\
+ \
+<!-- HOW IT WORKS -->\
+<section class="section how-section" id="how">\
+  <div class="section-inner">\
+    <p class="section-tag fade-up">Simple by design</p>\
+    <h2 class="section-title fade-up">Four steps,<br/>one minute</h2>\
+    <div class="steps-grid" style="margin-top:3rem">\
+      <div class="step fade-up">\
+        <span class="step-num">01</span>\
+        <h3 class="step-title">Enter the address</h3>\
+        <p class="step-desc">Type in the property address. Our geocoding pulls the exact lat/long coordinates to feed into satellite imagery.</p>\
+      </div>\
+      <div class="step fade-up">\
+        <span class="step-num">02</span>\
+        <h3 class="step-title">Auto-measure the roof</h3>\
+        <p class="step-desc">Google Solar API returns real roof area in square feet, pitch per segment, and image quality \'97 confirmed by two independent sources.</p>\
+      </div>\
+      <div class="step fade-up">\
+        <span class="step-num">03</span>\
+        <h3 class="step-title">Select services</h3>\
+        <p class="step-desc">Toggle add-ons, choose shingle type for replacements, and your custom pricing applies automatically to every line item.</p>\
+      </div>\
+      <div class="step fade-up">\
+        <span class="step-num">04</span>\
+        <h3 class="step-title">Generate &amp; present</h3>\
+        <p class="step-desc">A professional itemized estimate appears instantly, ready to show the homeowner, screenshot, or print \'97 while you're still on site.</p>\
+      </div>\
+    </div>\
+  </div>\
+</section>\
+ \
+<!-- TOOL -->\
+<section class="section tool-section" id="tool">\
+  <div class="section-inner">\
+    <p class="section-tag fade-up">Live demo</p>\
+    <h2 class="section-title fade-up">Try it right now</h2>\
+    <p class="section-sub fade-up">No account needed. Add your Google Maps API key in Settings to enable satellite measurement, or enter roof size manually.</p>\
+    <div class="tool-wrapper fade-up">\
+      <div class="tool-topbar">\
+        <div class="tool-logo-icon">\uc0\u55356 \u57312 </div>\
+        <div>\
+          <div class="tool-name">RoofBid Pro Estimator</div>\
+          <div class="tool-sub">Satellite measurement \'b7 Instant pricing \'b7 Fully customizable</div>\
+        </div>\
+        <button onclick="showToolTab('tsettings')" style="margin-left:auto;background:none;border:none;cursor:pointer;color:var(--text3);font-size:18px" aria-label="Settings">\uc0\u9881 </button>\
+      </div>\
+      <div class="tool-tab-row">\
+        <button class="tool-tab active" id="ttab-rejuv" onclick="showToolTab('rejuv')">\uc0\u55356 \u57151  Rejuvenation</button>\
+        <button class="tool-tab" id="ttab-replace" onclick="showToolTab('replace')">\uc0\u55357 \u56616  Replacement</button>\
+        <button class="tool-tab" id="ttab-tsettings" onclick="showToolTab('tsettings')">\uc0\u9881  Settings</button>\
+      </div>\
+ \
+      <!-- REJUVENATION PANEL -->\
+      <div class="tool-panel active" id="tpanel-rejuv">\
+        <div class="tlabel">Property lookup</div>\
+        <div class="taddr-row">\
+          <input type="text" id="t-addr-rejuv" placeholder="Enter property address (e.g. 1432 W Garland Ave, Spokane WA)" />\
+          <button class="tmeas-btn" id="t-lookup-rejuv-btn" onclick="toolLookup('rejuv')">\uc0\u55357 \u57072  Measure</button>\
+        </div>\
+        <div id="t-meas-rejuv" style="display:none">\
+          <div class="tmeas-card">\
+            <div class="tmeas-row">\
+              <div class="tmeas-item" style="margin-right:16px"><div class="mv" id="t-mv-sqft-rejuv">\'97</div><div class="ml">sq ft</div></div>\
+              <div class="tmeas-item" style="margin-right:16px"><div class="mv" id="t-mv-pitch-rejuv">\'97</div><div class="ml">pitch</div></div>\
+              <div class="tmeas-item" style="margin-right:16px"><div class="mv" id="t-mv-segs-rejuv">\'97</div><div class="ml">segments</div></div>\
+              <div class="tmeas-item"><div class="mv" id="t-mv-qual-rejuv">\'97</div><div class="ml">quality</div></div>\
+            </div>\
+            <span class="tsrc-badge" id="t-src-rejuv">Google Solar API</span>\
+            <span style="font-size:11px;color:var(--text3);margin-left:8px" id="t-imgdate-rejuv"></span>\
+          </div>\
+        </div>\
+        <div class="trow2">\
+          <div class="tfield"><label>Roof area (sq ft)</label><input type="number" id="t-sqft-rejuv" placeholder="e.g. 2000"/></div>\
+          <div class="tfield"><label>Pitch</label>\
+            <select id="t-pitch-rejuv">\
+              <option value="1.0">Low / flat (\uc0\u8804 3:12)</option>\
+              <option value="1.1" selected>Medium (4:12\'967:12)</option>\
+              <option value="1.25">Steep (8:12\'9612:12)</option>\
+              <option value="1.45">Very steep (>12:12)</option>\
+            </select>\
+          </div>\
+        </div>\
+        <div class="trow2">\
+          <div class="tfield"><label>Customer name</label><input type="text" id="t-cust-rejuv" placeholder="Jane Smith"/></div>\
+          <div class="tfield"><label>Phone / email</label><input type="text" id="t-contact-rejuv" placeholder="509-555-0100"/></div>\
+        </div>\
+        <hr class="tdivider"/>\
+        <div class="tlabel">Add-on services</div>\
+        <div class="taddon-row">\
+          <div><div class="taddon-label">Roof tune-up package</div><div class="taddon-sub">Caulking, flashings, nail pops, vent collars</div></div>\
+          <div style="display:flex;align-items:center;gap:8px">\
+            <input type="number" class="tinput-sm" id="t-tuneup-price" value="250"/>\
+            <label class="ttoggle"><input type="checkbox" id="t-tuneup-on"/><span class="ttoggle-slider"></span></label>\
+          </div>\
+        </div>\
+        <div class="taddon-row">\
+          <div><div class="taddon-label">Moss removal</div><div class="taddon-sub" id="t-moss-sub">$0.30/sq ft</div></div>\
+          <div style="display:flex;align-items:center;gap:8px">\
+            <label class="ttoggle"><input type="checkbox" id="t-moss-on"/><span class="ttoggle-slider"></span></label>\
+          </div>\
+        </div>\
+        <div class="taddon-row">\
+          <div><div class="taddon-label">Leak repair (pre-treatment)</div><div class="taddon-sub">Minor repair before application</div></div>\
+          <div style="display:flex;align-items:center;gap:8px">\
+            <input type="number" class="tinput-sm" id="t-leak-price" value="350"/>\
+            <label class="ttoggle"><input type="checkbox" id="t-leak-on"/><span class="ttoggle-slider"></span></label>\
+          </div>\
+        </div>\
+        <div class="taddon-row">\
+          <div><div class="taddon-label">3-treatment bundle (15-yr plan)</div><div class="taddon-sub">10% discount applied per treatment</div></div>\
+          <div style="display:flex;align-items:center;gap:8px">\
+            <label class="ttoggle"><input type="checkbox" id="t-bundle-on"/><span class="ttoggle-slider"></span></label>\
+          </div>\
+        </div>\
+        <hr class="tdivider"/>\
+        <button class="tgen-btn" onclick="genRejuv()">Generate bid estimate \uc0\u8594 </button>\
+        <div id="t-bid-rejuv" style="display:none"></div>\
+      </div>\
+ \
+      <!-- REPLACEMENT PANEL -->\
+      <div class="tool-panel" id="tpanel-replace">\
+        <div class="tlabel">Property lookup</div>\
+        <div class="taddr-row">\
+          <input type="text" id="t-addr-replace" placeholder="Enter property address"/>\
+          <button class="tmeas-btn" id="t-lookup-replace-btn" onclick="toolLookup('replace')">\uc0\u55357 \u57072  Measure</button>\
+        </div>\
+        <div id="t-meas-replace" style="display:none">\
+          <div class="tmeas-card">\
+            <div class="tmeas-row">\
+              <div class="tmeas-item" style="margin-right:16px"><div class="mv" id="t-mv-sqft-replace">\'97</div><div class="ml">sq ft</div></div>\
+              <div class="tmeas-item" style="margin-right:16px"><div class="mv" id="t-mv-pitch-replace">\'97</div><div class="ml">pitch</div></div>\
+              <div class="tmeas-item" style="margin-right:16px"><div class="mv" id="t-mv-segs-replace">\'97</div><div class="ml">segments</div></div>\
+              <div class="tmeas-item"><div class="mv" id="t-mv-qual-replace">\'97</div><div class="ml">quality</div></div>\
+            </div>\
+            <span class="tsrc-badge" id="t-src-replace">Google Solar API</span>\
+            <span style="font-size:11px;color:var(--text3);margin-left:8px" id="t-imgdate-replace"></span>\
+          </div>\
+        </div>\
+        <div class="trow2">\
+          <div class="tfield"><label>Roof area (sq ft)</label><input type="number" id="t-sqft-replace" placeholder="e.g. 2000"/></div>\
+          <div class="tfield"><label>Pitch</label>\
+            <select id="t-pitch-replace">\
+              <option value="1.0">Low / flat (\uc0\u8804 3:12)</option>\
+              <option value="1.1" selected>Medium (4:12\'967:12)</option>\
+              <option value="1.25">Steep (8:12\'9612:12)</option>\
+              <option value="1.45">Very steep (>12:12)</option>\
+            </select>\
+          </div>\
+        </div>\
+        <div class="trow2">\
+          <div class="tfield"><label>Customer name</label><input type="text" id="t-cust-replace" placeholder="Jane Smith"/></div>\
+          <div class="tfield"><label>Phone / email</label><input type="text" id="t-contact-replace" placeholder="509-555-0100"/></div>\
+        </div>\
+        <hr class="tdivider"/>\
+        <div class="tlabel">Select shingle type</div>\
+        <div class="shingle-grid" id="t-shingle-grid"></div>\
+        <div class="custom-shingle-box">\
+          <div class="custom-shingle-title">+ Custom / unlisted material</div>\
+          <div class="trow3" style="margin:0">\
+            <div class="tfield"><label>Name</label><input type="text" id="t-csh-name" placeholder="Metal panel" oninput="selectCustomSh()"/></div>\
+            <div class="tfield"><label>$/sq ft installed</label><input type="number" id="t-csh-price" placeholder="8.50" step="0.25" oninput="selectCustomSh()"/></div>\
+            <div class="tfield"><label>Warranty</label><input type="text" id="t-csh-warranty" placeholder="Lifetime" oninput="selectCustomSh()"/></div>\
+          </div>\
+        </div>\
+        <div class="tlabel">Replacement add-ons</div>\
+        <div class="taddon-row">\
+          <div><div class="taddon-label">Tear-off & disposal</div><div class="taddon-sub">Remove existing layers</div></div>\
+          <div style="display:flex;align-items:center;gap:6px">\
+            <input type="number" class="tinput-sm" id="t-tearoff-psf" value="1.50" step="0.25"/>\
+            <span style="font-size:11px;color:var(--text3)">/sf</span>\
+            <label class="ttoggle"><input type="checkbox" id="t-tearoff-on" checked/><span class="ttoggle-slider"></span></label>\
+          </div>\
+        </div>\
+        <div class="taddon-row">\
+          <div><div class="taddon-label">Underlayment / ice & water shield</div></div>\
+          <div style="display:flex;align-items:center;gap:6px">\
+            <input type="number" class="tinput-sm" id="t-underlay-psf" value="0.65" step="0.05"/>\
+            <span style="font-size:11px;color:var(--text3)">/sf</span>\
+            <label class="ttoggle"><input type="checkbox" id="t-underlay-on" checked/><span class="ttoggle-slider"></span></label>\
+          </div>\
+        </div>\
+        <div class="taddon-row">\
+          <div><div class="taddon-label">Ridge cap & ventilation</div></div>\
+          <div style="display:flex;align-items:center;gap:6px">\
+            <input type="number" class="tinput-sm" id="t-ridge-price" value="450"/>\
+            <label class="ttoggle"><input type="checkbox" id="t-ridge-on" checked/><span class="ttoggle-slider"></span></label>\
+          </div>\
+        </div>\
+        <div class="taddon-row">\
+          <div><div class="taddon-label">Flashing replacement</div></div>\
+          <div style="display:flex;align-items:center;gap:6px">\
+            <input type="number" class="tinput-sm" id="t-flashing-price" value="550"/>\
+            <label class="ttoggle"><input type="checkbox" id="t-flashing-on"/><span class="ttoggle-slider"></span></label>\
+          </div>\
+        </div>\
+        <div class="taddon-row">\
+          <div><div class="taddon-label">Decking repair</div><div class="taddon-sub">$/sheet \'d7 qty</div></div>\
+          <div style="display:flex;align-items:center;gap:6px">\
+            <input type="number" class="tinput-sm" id="t-decking-price" value="85"/>\
+            <input type="number" class="tinput-sm" id="t-decking-qty" value="0" min="0" style="width:50px" placeholder="qty"/>\
+          </div>\
+        </div>\
+        <hr class="tdivider"/>\
+        <button class="tgen-btn" onclick="genReplace()">Generate replacement bid \uc0\u8594 </button>\
+        <div id="t-bid-replace" style="display:none"></div>\
+      </div>\
+ \
+      <!-- SETTINGS PANEL -->\
+      <div class="tool-panel" id="tpanel-tsettings">\
+        <div class="tlabel">Google Maps API key</div>\
+        <div class="key-note">Get a free key at <a href="https://console.cloud.google.com" target="_blank">console.cloud.google.com</a> \'97 enable Solar API + Geocoding API. Stored in your browser only.</div>\
+        <div class="taddr-row" style="margin-bottom:16px">\
+          <input type="password" id="t-gkey" placeholder="AIza..." style="font-family:var(--ff-mono);font-size:12px"/>\
+          <button class="tmeas-btn" onclick="saveGkey()">Save key</button>\
+        </div>\
+        <hr class="tdivider"/>\
+        <div class="tlabel">Company info</div>\
+        <div class="settings-grid">\
+          <div class="tfield"><label>Company name</label><input type="text" id="t-company" value="Roof Maxx of Spokane"/></div>\
+          <div class="tfield"><label>Phone</label><input type="text" id="t-phone" value="509-954-1786"/></div>\
+        </div>\
+        <div class="settings-grid">\
+          <div class="tfield"><label>State sales tax (%)</label><input type="number" id="t-tax" value="8.9" step="0.1"/></div>\
+          <div class="tfield"><label>Waste factor (%)</label><input type="number" id="t-waste" value="12" step="1"/></div>\
+        </div>\
+        <hr class="tdivider"/>\
+        <div class="tlabel">Rejuvenation pricing</div>\
+        <div class="settings-grid">\
+          <div class="tfield"><label>Base treatment ($/sq ft)</label><input type="number" id="t-rejuv-base" value="1.60" step="0.05"/></div>\
+          <div class="tfield"><label>Moss removal ($/sq ft)</label><input type="number" id="t-moss-psf" value="0.30" step="0.05"/></div>\
+        </div>\
+        <hr class="tdivider"/>\
+        <div class="tlabel">Shingle options</div>\
+        <div id="t-shingle-editor"></div>\
+        <button onclick="addShingle()" style="font-size:13px;margin-top:8px;width:100%;padding:8px;background:var(--bg3);border:1px solid var(--border2);border-radius:6px;color:var(--text2);cursor:pointer;font-family:var(--ff-body)">+ Add shingle type</button>\
+        <hr class="tdivider"/>\
+        <button class="tgen-btn" style="background:var(--green)" onclick="saveAllSettings()">Save all settings</button>\
+        <div id="t-saved-msg" style="display:none;margin-top:8px;font-size:13px;color:var(--green2);text-align:center">\uc0\u10003  Settings saved</div>\
+      </div>\
+    </div>\
+  </div>\
+</section>\
+ \
+<!-- PRICING -->\
+<section class="section pricing-section" id="pricing">\
+  <div class="section-inner">\
+    <p class="section-tag fade-up">Simple pricing</p>\
+    <h2 class="section-title fade-up">One extra job<br/>pays for the year</h2>\
+    <p class="section-sub fade-up">Roofing companies that close one additional job per month because of faster bids get 10\'d7 return on this tool. Pick your plan.</p>\
+    <div class="pricing-grid">\
+      <div class="pricing-card fade-up">\
+        <div class="pricing-name">Starter</div>\
+        <div class="pricing-price">$99<span>/mo</span></div>\
+        <div class="pricing-desc">For solo operators and small crews just getting started with digital estimating.</div>\
+        <ul class="pricing-features">\
+          <li>Satellite roof measurement</li>\
+          <li>Rejuvenation + replacement bids</li>\
+          <li>Custom pricing controls</li>\
+          <li>Unlimited estimates</li>\
+          <li>1 user</li>\
+        </ul>\
+        <button class="pricing-btn">Get started</button>\
+      </div>\
+      <div class="pricing-card featured fade-up">\
+        <div class="pricing-badge">Most popular</div>\
+        <div class="pricing-name">Pro</div>\
+        <div class="pricing-price">$199<span>/mo</span></div>\
+        <div class="pricing-desc">For growing companies that want branded proposals and faster close rates.</div>\
+        <ul class="pricing-features">\
+          <li>Everything in Starter</li>\
+          <li>Branded PDF proposal output</li>\
+          <li>Email estimate to homeowner</li>\
+          <li>E-signature link</li>\
+          <li>3 users</li>\
+          <li>Priority support</li>\
+        </ul>\
+        <button class="pricing-btn">Get started</button>\
+      </div>\
+      <div class="pricing-card fade-up">\
+        <div class="pricing-name">Team</div>\
+        <div class="pricing-price">$349<span>/mo</span></div>\
+        <div class="pricing-desc">For multi-crew operations with reps in the field generating bids simultaneously.</div>\
+        <ul class="pricing-features">\
+          <li>Everything in Pro</li>\
+          <li>Unlimited users</li>\
+          <li>Bid history & archive</li>\
+          <li>Auto follow-up sequences</li>\
+          <li>EagleView integration</li>\
+          <li>White-label option</li>\
+        </ul>\
+        <button class="pricing-btn">Get started</button>\
+      </div>\
+    </div>\
+  </div>\
+</section>\
+ \
+<footer>\
+  <div class="footer-inner">\
+    <div class="footer-logo"><span>Roof</span>Bid Pro</div>\
+    <div class="footer-copy">\'a9 2026 RoofBid Pro. Built for roofing contractors.</div>\
+    <div class="footer-links">\
+      <a href="#">Privacy</a>\
+      <a href="#">Terms</a>\
+      <a href="#">Contact</a>\
+    </div>\
+  </div>\
+</footer>\
+ \
+<script>\
+/* ---------- TOOL STATE ---------- */\
+let tState = \{\
+  gkey: '', company: 'Roof Maxx of Spokane', phone: '509-954-1786',\
+  tax: 8.9, waste: 12, rejuvBase: 1.60, mossPsf: 0.30,\
+  selectedShingle: 2, customSh: null,\
+  shingles: [\
+    \{id:1,name:'3-tab asphalt (standard)',psf:4.50,warranty:'25 yr'\},\
+    \{id:2,name:'Architectural / dimensional',psf:5.75,warranty:'30 yr'\},\
+    \{id:3,name:'Malarkey Vista AR (premium)',psf:7.20,warranty:'45 yr'\},\
+    \{id:4,name:'Impact-resistant class 4',psf:8.50,warranty:'50 yr'\},\
+    \{id:5,name:'Metal standing seam',psf:12.00,warranty:'Lifetime'\},\
+    \{id:6,name:'Cedar shake (synthetic)',psf:9.25,warranty:'30 yr'\},\
+  ]\
+\};\
+ \
+function showToolTab(t) \{\
+  const tabs = ['rejuv','replace','tsettings'];\
+  tabs.forEach(x => \{\
+    document.getElementById('ttab-'+x).classList.toggle('active', x===t);\
+    document.getElementById('tpanel-'+x).classList.toggle('active', x===t);\
+  \});\
+\}\
+ \
+function saveGkey() \{ tState.gkey = document.getElementById('t-gkey').value.trim(); alert('API key saved for this session.'); \}\
+ \
+function saveAllSettings() \{\
+  tState.company = document.getElementById('t-company').value;\
+  tState.phone = document.getElementById('t-phone').value;\
+  tState.tax = parseFloat(document.getElementById('t-tax').value)||8.9;\
+  tState.waste = parseFloat(document.getElementById('t-waste').value)||12;\
+  tState.rejuvBase = parseFloat(document.getElementById('t-rejuv-base').value)||1.60;\
+  tState.mossPsf = parseFloat(document.getElementById('t-moss-psf').value)||0.30;\
+  document.getElementById('t-moss-sub').textContent = '$'+tState.mossPsf.toFixed(2)+'/sq ft';\
+  readShEditor(); renderShGrid();\
+  const m = document.getElementById('t-saved-msg');\
+  m.style.display='block'; setTimeout(()=>m.style.display='none',2000);\
+\}\
+ \
+async function toolLookup(mode) \{\
+  const addr = document.getElementById('t-addr-'+mode).value.trim();\
+  if(!addr)\{ alert('Please enter an address.'); return; \}\
+  const btn = document.getElementById('t-lookup-'+mode+'-btn');\
+  btn.disabled=true; btn.textContent='Looking up...';\
+  try \{\
+    const geo = await fetch(`https://nominatim.openstreetmap.org/search?q=$\{encodeURIComponent(addr)\}&format=json&limit=1`,\{headers:\{'Accept-Language':'en'\}\});\
+    const gd = await geo.json();\
+    if(!gd.length) throw new Error('Address not found');\
+    const \{lat,lon\} = gd[0];\
+    let sqft=null, pitch=null, segs=null, qual='N/A', imgDate='';\
+    if(tState.gkey) \{\
+      try \{\
+        const sr = await fetch(`https://solar.googleapis.com/v1/buildingInsights:findClosest?location.latitude=$\{lat\}&location.longitude=$\{lon\}&key=$\{tState.gkey\}`);\
+        const sd = await sr.json();\
+        if(sd.solarPotential) \{\
+          sqft = Math.round((sd.solarPotential.wholeRoofStats?.areaMeters2||0)*10.764);\
+          const sg = sd.solarPotential.roofSegmentStats||[];\
+          segs = sg.length;\
+          if(sg.length)\{\
+            const ta=sg.reduce((s,x)=>s+(x.stats?.areaMeters2||0),0);\
+            const wp=sg.reduce((s,x)=>\{const a=x.stats?.areaMeters2||0;return s+(a/ta)*(x.pitchDegrees||15);\},0);\
+            pitch = Math.round(Math.tan(wp*Math.PI/180)*12)+':12';\
+          \}\
+          qual = sd.imageryQuality||'HIGH';\
+          if(sd.imageryDate) imgDate=`$\{sd.imageryDate.year\}-$\{String(sd.imageryDate.month).padStart(2,'0')\}`;\
+        \}\
+      \} catch(e)\{ console.warn(e); \}\
+    \}\
+    if(sqft)\{\
+      document.getElementById('t-mv-sqft-'+mode).textContent=sqft.toLocaleString();\
+      document.getElementById('t-mv-pitch-'+mode).textContent=pitch||'\'97';\
+      document.getElementById('t-mv-segs-'+mode).textContent=segs||'\'97';\
+      document.getElementById('t-mv-qual-'+mode).textContent=qual;\
+      document.getElementById('t-imgdate-'+mode).textContent=imgDate?'Imagery: '+imgDate:'';\
+      document.getElementById('t-meas-'+mode).style.display='block';\
+      document.getElementById('t-sqft-'+mode).value=sqft;\
+      const pm = getPitchMult(pitch);\
+      document.getElementById('t-pitch-'+mode).value=pm;\
+    \} else \{\
+      document.getElementById('t-meas-'+mode).style.display='none';\
+      alert(tState.gkey?'Solar API returned no data \'97 enter measurements manually.':'Add a Google Maps API key in Settings to enable satellite measurement.');\
+    \}\
+  \} catch(e)\{ alert('Lookup failed: '+e.message); \}\
+  btn.disabled=false; btn.innerHTML='\uc0\u55357 \u57072  Measure';\
+\}\
+ \
+function getPitchMult(p)\{if(!p)return'1.1';const n=parseInt(p);if(isNaN(n))return'1.1';if(n<=3)return'1.0';if(n<=7)return'1.1';if(n<=12)return'1.25';return'1.45';\}\
+function getTaxRate()\{return (parseFloat(document.getElementById('t-tax')?.value)||tState.tax)/100;\}\
+function getWasteFactor()\{return (parseFloat(document.getElementById('t-waste')?.value)||tState.waste)/100;\}\
+function getRejuvBase()\{return parseFloat(document.getElementById('t-rejuv-base')?.value)||tState.rejuvBase;\}\
+function getMossPsf()\{return parseFloat(document.getElementById('t-moss-psf')?.value)||tState.mossPsf;\}\
+ \
+function genRejuv()\{\
+  const sqft=parseFloat(document.getElementById('t-sqft-rejuv').value)||0;\
+  if(!sqft)\{alert('Enter or measure a roof area first.');return;\}\
+  const pitch=parseFloat(document.getElementById('t-pitch-rejuv').value)||1.1;\
+  const base=getRejuvBase(); const tax=getTaxRate();\
+  const bundle=document.getElementById('t-bundle-on').checked;\
+  const disc=bundle?0.9:1.0;\
+  const tmt=sqft*base*pitch*disc;\
+  let lines=[\{label:'Roof Maxx treatment',sub:sqft.toLocaleString()+' sq ft \'d7 $'+base.toFixed(2)+(pitch>1?' \'d7 '+pitch+'\'d7 pitch':'')+(bundle?' (10% bundle)':''),amt:tmt\}];\
+  let sub=tmt;\
+  if(document.getElementById('t-tuneup-on').checked)\{const p=parseFloat(document.getElementById('t-tuneup-price').value)||250;lines.push(\{label:'Roof tune-up',sub:'Caulking, flashings, nail pops',amt:p\});sub+=p;\}\
+  if(document.getElementById('t-moss-on').checked)\{const mp=getMossPsf();const mc=sqft*mp;lines.push(\{label:'Moss removal',sub:sqft.toLocaleString()+' sq ft \'d7 $'+mp.toFixed(2),amt:mc\});sub+=mc;\}\
+  if(document.getElementById('t-leak-on').checked)\{const p=parseFloat(document.getElementById('t-leak-price').value)||350;lines.push(\{label:'Leak repair',sub:'Pre-treatment',amt:p\});sub+=p;\}\
+  const taxAmt=sub*tax; const total=sub+taxAmt;\
+  const savings=Math.max(0,Math.round(sub*6-total));\
+  const addr=document.getElementById('t-addr-rejuv').value||'Property';\
+  const cust=document.getElementById('t-cust-rejuv').value;\
+  const contact=document.getElementById('t-contact-rejuv').value;\
+  renderBidOut('t-bid-rejuv',\{type:'Rejuvenation',addr,cust,contact,lines,sub,taxAmt,total,savings:`Saves ~$$\{savings.toLocaleString()\} vs full replacement`,note:bundle?`3-treatment 15-year plan: reapply every 5 years.`:`Can be reapplied up to 3\'d7 over 15 years.`\});\
+\}\
+ \
+function genReplace()\{\
+  const sqft=parseFloat(document.getElementById('t-sqft-replace').value)||0;\
+  if(!sqft)\{alert('Enter or measure a roof area first.');return;\}\
+  const pitch=parseFloat(document.getElementById('t-pitch-replace').value)||1.1;\
+  const tax=getTaxRate(); const waste=getWasteFactor();\
+  const wasted=sqft*(1+waste);\
+  const sh=getSelShingle(); if(!sh)\{alert('Select a shingle type.');return;\}\
+  const mat=wasted*sh.psf;\
+  let lines=[\{label:sh.name+' \'97 materials + labor',sub:Math.round(wasted).toLocaleString()+' sq ft (incl. '+Math.round(tState.waste)+'% waste) \'d7 $'+sh.psf.toFixed(2),amt:mat\}];\
+  let sub=mat;\
+  if(document.getElementById('t-tearoff-on').checked)\{const p=(parseFloat(document.getElementById('t-tearoff-psf').value)||1.50)*sqft;lines.push(\{label:'Tear-off & disposal',sub:sqft.toLocaleString()+' sq ft',amt:p\});sub+=p;\}\
+  if(document.getElementById('t-underlay-on').checked)\{const p=(parseFloat(document.getElementById('t-underlay-psf').value)||0.65)*sqft;lines.push(\{label:'Underlayment / ice & water shield',sub:sqft.toLocaleString()+' sq ft',amt:p\});sub+=p;\}\
+  if(document.getElementById('t-ridge-on').checked)\{const p=parseFloat(document.getElementById('t-ridge-price').value)||450;lines.push(\{label:'Ridge cap & ventilation',sub:'',amt:p\});sub+=p;\}\
+  if(document.getElementById('t-flashing-on').checked)\{const p=parseFloat(document.getElementById('t-flashing-price').value)||550;lines.push(\{label:'Flashing replacement',sub:'',amt:p\});sub+=p;\}\
+  const sheets=parseInt(document.getElementById('t-decking-qty').value)||0;\
+  if(sheets>0)\{const p=(parseFloat(document.getElementById('t-decking-price').value)||85)*sheets;lines.push(\{label:'Decking repair',sub:sheets+' sheets',amt:p\});sub+=p;\}\
+  const taxAmt=sub*tax; const total=sub+taxAmt;\
+  const addr=document.getElementById('t-addr-replace').value||'Property';\
+  const cust=document.getElementById('t-cust-replace').value;\
+  const contact=document.getElementById('t-contact-replace').value;\
+  renderBidOut('t-bid-replace',\{type:'Replacement',addr,cust,contact,lines,sub,taxAmt,total,savings:null,note:`$\{sh.name\} \'97 $\{sh.warranty\} warranty. Waste factor: $\{Math.round(tState.waste)\}%.`\});\
+\}\
+ \
+function renderBidOut(id,d)\{\
+  const el=document.getElementById(id);\
+  const dt=new Date().toLocaleDateString('en-US',\{month:'short',day:'numeric',year:'numeric'\});\
+  const co=document.getElementById('t-company')?.value||tState.company;\
+  const ph=document.getElementById('t-phone')?.value||tState.phone;\
+  const isRej=d.type==='Rejuvenation';\
+  const linesHtml=d.lines.map(l=>`<div class="bid-line"><div><div class="bid-line-label">$\{l.label\}</div><div class="bid-line-sub">$\{l.sub\}</div></div><div class="bid-line-amt">$$\{Math.round(l.amt).toLocaleString()\}</div></div>`).join('');\
+  const savingsHtml=d.savings?`<div class="savings-strip">\uc0\u55356 \u57151  $\{d.savings\}</div>`:'';\
+  el.innerHTML=`<div class="bid-out-card"><div class="bid-out-header"><div><div class="bid-company">$\{co\}</div><div class="bid-address">$\{d.addr\}$\{d.cust?' \'b7 '+d.cust:''\}</div>$\{d.contact?`<div class="bid-address">$\{d.contact\}</div>`:''\}</div><div style="text-align:right"><div style="font-size:12px;color:var(--text3)">$\{dt\}</div><div style="font-size:12px;color:var(--text3)">$\{ph\}</div><div class="type-badge $\{isRej?'type-rejuv':'type-replace'\}" style="margin-top:4px;display:inline-block">$\{d.type\}</div></div></div><div style="font-size:10px;color:var(--text3);font-family:var(--ff-mono);text-transform:uppercase;letter-spacing:.07em;margin-bottom:8px">Estimate breakdown</div>$\{linesHtml\}<div class="bid-line"><div class="bid-line-label">Subtotal</div><div class="bid-line-amt">$$\{Math.round(d.sub).toLocaleString()\}</div></div><div class="bid-line"><div class="bid-line-label">WA tax ($\{(getTaxRate()*100).toFixed(1)\}%)</div><div class="bid-line-amt">$$\{Math.round(d.taxAmt).toLocaleString()\}</div></div><div class="bid-total-row"><span class="bid-total-label">Total estimate</span><span class="bid-total-amt">$$\{Math.round(d.total).toLocaleString()\}</span></div>$\{savingsHtml\}<div class="bid-note-text">$\{d.note\}</div></div>`;\
+  el.style.display='block';\
+  el.scrollIntoView(\{behavior:'smooth',block:'nearest'\});\
+\}\
+ \
+function renderShGrid()\{\
+  const g=document.getElementById('t-shingle-grid'); if(!g)return;\
+  g.innerHTML=tState.shingles.map(s=>`<div class="shingle-card$\{s.id===tState.selectedShingle?' selected':''\}" onclick="selSh($\{s.id\})"><div class="shingle-name">$\{s.name\}</div><div class="shingle-price">$$\{s.psf.toFixed(2)\}/sq ft</div><div class="shingle-warranty">$\{s.warranty\}</div></div>`).join('');\
+\}\
+function selSh(id)\{tState.selectedShingle=id;tState.customSh=null;renderShGrid();\}\
+function selectCustomSh()\{const n=document.getElementById('t-csh-name').value;const p=parseFloat(document.getElementById('t-csh-price').value);const w=document.getElementById('t-csh-warranty').value;if(n&&p)\{tState.selectedShingle=-1;tState.customSh=\{id:-1,name:n,psf:p,warranty:w||'N/A'\};renderShGrid();\}\}\
+function getSelShingle()\{if(tState.selectedShingle===-1)return tState.customSh;return tState.shingles.find(s=>s.id===tState.selectedShingle)||null;\}\
+function renderShEditor()\{\
+  const c=document.getElementById('t-shingle-editor'); if(!c)return;\
+  c.innerHTML=tState.shingles.map((s,i)=>`<div style="display:grid;grid-template-columns:1fr 72px 72px 28px;gap:6px;margin-bottom:6px;align-items:center"><input type="text" value="$\{s.name\}" style="font-size:12px;height:30px;background:var(--bg3);border:1px solid var(--border2);border-radius:4px;color:var(--text);padding:0 8px;outline:none" onchange="tState.shingles[$\{i\}].name=this.value"/><input type="number" value="$\{s.psf\}" step="0.25" style="font-size:12px;height:30px;background:var(--bg3);border:1px solid var(--border2);border-radius:4px;color:var(--text);padding:0 6px;text-align:right;outline:none" onchange="tState.shingles[$\{i\}].psf=parseFloat(this.value)"/><input type="text" value="$\{s.warranty\}" style="font-size:12px;height:30px;background:var(--bg3);border:1px solid var(--border2);border-radius:4px;color:var(--text);padding:0 6px;outline:none" onchange="tState.shingles[$\{i\}].warranty=this.value"/><button onclick="rmSh($\{i\})" style="height:28px;font-size:16px;color:var(--danger);background:none;border:none;cursor:pointer">\'d7</button></div>`).join('')+`<div style="display:grid;grid-template-columns:1fr 72px 72px 28px;gap:6px;padding-bottom:4px"><span style="font-size:10px;color:var(--text3);font-family:var(--ff-mono)">Name</span><span style="font-size:10px;color:var(--text3);font-family:var(--ff-mono)">$/sq ft</span><span style="font-size:10px;color:var(--text3);font-family:var(--ff-mono)">Warranty</span><span></span></div>`;\
+\}\
+function addShingle()\{tState.shingles.push(\{id:Date.now(),name:'New shingle type',psf:6.00,warranty:'30 yr'\});renderShEditor();renderShGrid();\}\
+function rmSh(i)\{tState.shingles.splice(i,1);renderShEditor();renderShGrid();\}\
+function readShEditor()\{\}\
+ \
+/* ---------- SCROLL ANIMATIONS ---------- */\
+const obs = new IntersectionObserver((entries)=>\{entries.forEach(e=>\{if(e.isIntersecting)e.target.classList.add('visible');\});\},\{threshold:0.1\});\
+document.querySelectorAll('.fade-up').forEach(el=>obs.observe(el));\
+ \
+renderShGrid();\
+renderShEditor();\
+</script>\
+</body>\
+</html>}
